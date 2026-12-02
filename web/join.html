@@ -102,7 +102,7 @@
       const done = item.follow_up && item.follow_up.fixed;
       const tried = item.follow_up && !item.follow_up.fixed;
       const follow = done
-        ? `<div class="success">${CHECK}<p>You answered the check question correctly. ${esc(item.follow_up.feedback)}</p></div>`
+        ? `<div class="success">${CHECK}<p>You passed the quick check. ${esc(item.follow_up.feedback)}</p></div>`
         : `<label for="f-${esc(m.misconception_id)}">Check question: ${esc(m.follow_up_question)}</label>
            ${tried ? `<p class="muted small" style="margin-bottom:8px">${esc(item.follow_up.feedback)} Try once more.</p>` : ""}
            <textarea id="f-${esc(m.misconception_id)}" maxlength="1000" style="min-height:80px"></textarea>
@@ -110,7 +110,7 @@
            <p class="error" role="alert"></p>`;
       return `
         <article class="result reveal" data-mid="${esc(m.misconception_id)}">
-          <span class="tag ${done ? "ok" : "muddled"}">${done ? "Unmuddled" : "Common mix-up"}</span>
+          <span class="tag ${done ? "ok" : "muddled"}">${done ? "Passed the check" : "Common mix-up"}</span>
           <h3>${esc(item.topic)}</h3>
           <p class="your">You wrote: ${esc(item.your_answer)}</p>
           <p>${esc(m.learner_feedback)}</p>
