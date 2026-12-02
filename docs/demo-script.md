@@ -1,38 +1,60 @@
-# Demo video script (3 minutes)
+# Demo video: narration script (2:05)
+
+You are the narrator. The video is already cut; each line below is timed to its scene and
+already appears on screen as a subtitle, so read it word for word.
 
 **The one idea judges should remember:** Unmuddle turns a pile of student answers into a
-specific thing the teacher can do in the next 2 minutes. Everything in the video builds
-to the 2-minute fix.
+specific thing a teacher can do in the next 2 minutes.
 
-## Before you record
+## How to record
 
-- Run the app with your Gemini key, and do one full run first so the real misconception
-  names and fixes are ready and you know what they say.
-- Have the README results table filled in with your real MiniLM and Gemini numbers.
-  Scene 6 depends on them.
-- Two windows: the dashboard (laptop, 1280x800 or larger) and the learner page (phone,
-  or a narrow browser window).
-- Record with QuickTime (File > New Screen Recording) or OBS. Speak slowly; the script is
-  about 420 words, which fits 3 minutes with pauses.
-- Turn off notifications. Zoom the browser to 110% so text is readable on YouTube.
+- Record each numbered line as its own short clip, named by its number: `01.m4a`, `02.m4a`,
+  and so on. Separate clips are easier: I place each one at its exact start time, so you
+  never have to match the video while speaking. One long take also works.
+- Speak a little slower than normal, warm and clear, like explaining to a friend.
+  Leave half a second of silence at the start and end of each clip.
+- Phone voice memo is fine. Use a quiet room, phone 20 cm from your mouth, no music.
+- Lines in **bold** are the moments to lean on.
 
-## Scene by scene
+## The sketch (0:00 to 0:27)
 
-| Time | On screen | Say |
-|---|---|---|
-| 0:00 | Landing page, hero animation playing | "I'm a TA for a data science class of 50 students. After I grade, I know who got a question wrong. I don't know why. And if I can't see why, I can't fix it." |
-| 0:15 | Hero animation clusters form | "That's even harder for student leaders teaching AI to beginners. Beginners pick up myths fast: ChatGPT searches the internet, computers can't be biased. Unmuddle finds those myths, and tells you what to do about them." |
-| 0:30 | Click Lesson 8, dashboard with QR code | "A leader picks a lesson, or writes their own questions for any subject. Learners scan the code. No accounts." |
-| 0:40 | Phone: answer "It searches Google and summarizes the results" | "Learners answer in their own words, not multiple choice, because the wording is where the misconception shows." |
-| 0:55 | Laptop: open the demo class, press Find misconceptions, the three progress steps light up | "Three steps. Gemini checks each answer against the reference answer. Sentence embeddings group the wrong answers by meaning. Then the model names each group and writes a fix." |
-| 1:15 | Results appear; point at the top misconception card | "Here's what I'd want as a teacher. Not '42 percent got it wrong'. Instead: 5 learners believe ChatGPT searches the internet." |
-| 1:30 | **Hold on the 2-minute fix. Read it out.** | "And here's what to do about it, in class, right now: [read the fix on screen]. That's the core of Unmuddle. Every misconception comes with a 2-minute action." |
-| 1:50 | Open "What they wrote"; show the example answers | "The leader can always check the reasoning: these are the actual answers in this group, so nothing is hidden behind the AI." |
-| 2:00 | Class map at the top | "The class map shows the whole room at once: who got it right, and which misconception everyone else is in." |
-| 2:10 | Phone: feedback card and check question; answer it correctly | "Each learner gets feedback on their own answer, and a new quick understanding check." |
-| 2:20 | Laptop: the learner's dot turns plum | "When they pass the check, their dot turns plum. It's a quick check, not proof they've learned it for good, but it tells the leader whether the fix landed." |
-| 2:30 | README results table | "Does the grouping actually work? We hand-labeled the misconception behind every wrong answer and scored the groups with the Adjusted Rand Index. Word overlap scores 0.29. Meaning-based embeddings score [your number]. And the code runs the same test on Eedi, where experts labeled real students' mistakes." |
-| 2:50 | Landing page | "Unmuddle: see what your class got wrong, and why, and what to do next." |
+| # | Starts | Max length | Say |
+|---|---|---|---|
+| 01 | 0:00 | 3.5 s | This is Priya. She runs her school's AI club. |
+| 02 | 0:04 | 4 s | Today she asks her group one question: how does ChatGPT answer you? |
+| 03 | 0:08 | 3 s | Thirty answers come back. Most are wrong. |
+| 04 | 0:11 | 3.5 s | But wrong how? And where does she even start? |
+| 05 | 0:15 | 5 s | Unmuddle reads every answer and groups the wrong ones by the idea behind them. |
+| 06 | 0:21 | 3.5 s | **Then it hands her a two-minute fix.** |
+| 07 | 0:25 | 1.5 s | This is Unmuddle. |
+
+## The app (0:27 to 1:51)
+
+| # | Starts | Max length | Say |
+|---|---|---|---|
+| 08 | 0:27 | 4 s | Here's how it works. Learners answer in their own words. |
+| 09 | 0:31 | 8.5 s | Unmuddle finds the misconceptions behind the wrong answers, ranks them, and gives you a fix for each. |
+| 10 | 0:41 | 6.5 s | Start with one of twelve beginner AI lessons, or write your own questions for any subject. |
+| 11 | 0:48 | 5.5 s | Learners join with a code or a QR code. No accounts, no app. |
+| 12 | 0:54 | 8.5 s | Maya answers on her phone, in her own words. She thinks ChatGPT searches Google. |
+| 13 | 1:03 | 3.5 s | Her answer shows up live on the dashboard. |
+| 14 | 1:07 | 9.5 s | Then one click. Unmuddle checks every answer, groups the wrong ones by meaning, and names each misconception. |
+| 15 | 1:18 | 2.5 s | Four learners think ChatGPT searches the internet. |
+| 16 | 1:21 | 4.5 s | **And here's a two-minute fix to use in class, right now.** |
+| 17 | 1:26 | 4.5 s | You can always see the real answers behind each group. |
+| 18 | 1:31 | 4.5 s | The class map shows the whole room at a glance. |
+| 19 | 1:36 | 8.5 s | Each learner gets kind feedback on their own answer, and a quick check question. Maya tries again. |
+| 20 | 1:46 | 4.5 s | She gets it, and her dot turns plum. |
+
+## The close (1:51 to 2:05)
+
+| # | Starts | Max length | Say |
+|---|---|---|---|
+| 21 | 1:51 | 7 s | Does the grouping really work? We test it against hand-labeled misconceptions, and against a word-overlap baseline. |
+| 22 | 1:59 | 5 s | **Unmuddle. See what your class got wrong, why, and what to do next.** |
+
+Once your MiniLM or Gemini score is in, line 21 becomes: "Does the grouping really work?
+Word overlap scores 0.29. Meaning-based grouping scores [your number]." Record that version.
 
 ## Questions a judge may ask, and short answers
 
