@@ -82,7 +82,7 @@
             <ul class="quotes">${m.examples.map(e => `<li>${esc(e)}</li>`).join("")}</ul>
           </details>
           <p class="check">
-            <span class="fixed-count" data-role="fixed">${stats.fixed} of ${m.size}</span> fixed it on the check question.
+            <span class="fixed-count" data-role="fixed">${stats.fixed} of ${m.size}</span> passed the quick check.
             <br>Check question: ${esc(m.follow_up_question)}
           </p>
         </article>`;
@@ -108,7 +108,7 @@
           <div class="legend">
             <span><i class="r"></i>Got it right</span>
             <span><i></i>Muddled, one cluster per misconception</span>
-            <span><i class="f"></i>Fixed on the check question</span>
+            <span><i class="f"></i>Passed the quick check</span>
           </div>
           ${rows}
         </section>`;
